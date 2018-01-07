@@ -54,6 +54,7 @@ confvar=$(if $(filter undefined,$(origin $(confvar_key))),$(eval $(confvar_key):
 # @param 1: File name.
 ##
 strip_last=$(patsubst %.$(lastword $(subst .,$(space),$(1))),%,$(1))
+dollar2=$(subst $$,$$$$,$(1))
 
 paren_left = (
 paren_right = )
